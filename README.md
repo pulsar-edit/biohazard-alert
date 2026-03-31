@@ -1,3 +1,4 @@
+# This repo is archived under Pulsar-Edit as it's no longer used
 # biohazard-alert
 
 > A GitHub App built with [Probot](https://github.com/probot/probot) to deliver notifications of toxic comments
